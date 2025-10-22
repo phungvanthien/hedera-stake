@@ -1,0 +1,166 @@
+yarn run v1.22.22
+$ GENERATE_SOURCEMAP=false BROWSER=none react-scripts start
+Browserslist: caniuse-lite is outdated. Please run:
+  npx browserslist@latest --update-db
+  Why you should do it regularly: https://github.com/browserslist/browserslist#browsers-data-updating
+(node:24536) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:24536) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+Starting the development server...
+
+Compiled with warnings.
+
+src/components/VSTAStakingPanel.tsx
+  Line 3:31:   'VSTA_STAKING_HELPERS' is defined but never used          @typescript-eslint/no-unused-vars
+  Line 15:28:  'setDeploymentStatus' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+WARNING in src/components/VSTAStakingPanel.tsx
+  Line 3:31:   'VSTA_STAKING_HELPERS' is defined but never used          @typescript-eslint/no-unused-vars
+  Line 15:28:  'setDeploymentStatus' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+webpack compiled with 1 warning
+ERROR in src/sdk/sdk.ts:1067:18
+TS2571: Object is of type 'unknown'.
+    1065 |     } catch (error) {
+    1066 |     // Enhanced error handling for CONTRACT_REVERT_EXECUTED
+  > 1067 |     if (error && error.message && error.message.includes('CONTRACT_REVERT_EXECUTED')) {
+         |                  ^^^^^
+    1068 |       console.error('🔍 CONTRACT_REVERT_EXECUTED detailed analysis:', {
+    1069 |         error: error.message,
+    1070 |         transactionId: error.transactionId,
+
+ERROR in src/sdk/sdk.ts:1067:35
+TS2571: Object is of type 'unknown'.
+    1065 |     } catch (error) {
+    1066 |     // Enhanced error handling for CONTRACT_REVERT_EXECUTED
+  > 1067 |     if (error && error.message && error.message.includes('CONTRACT_REVERT_EXECUTED')) {
+         |                                   ^^^^^
+    1068 |       console.error('🔍 CONTRACT_REVERT_EXECUTED detailed analysis:', {
+    1069 |         error: error.message,
+    1070 |         transactionId: error.transactionId,
+
+ERROR in src/sdk/sdk.ts:1069:16
+TS2571: Object is of type 'unknown'.
+    1067 |     if (error && error.message && error.message.includes('CONTRACT_REVERT_EXECUTED')) {
+    1068 |       console.error('🔍 CONTRACT_REVERT_EXECUTED detailed analysis:', {
+  > 1069 |         error: error.message,
+         |                ^^^^^
+    1070 |         transactionId: error.transactionId,
+    1071 |         receipt: error.receipt,
+    1072 |         gasUsed: error.gasUsed,
+
+ERROR in src/sdk/sdk.ts:1070:24
+TS2571: Object is of type 'unknown'.
+    1068 |       console.error('🔍 CONTRACT_REVERT_EXECUTED detailed analysis:', {
+    1069 |         error: error.message,
+  > 1070 |         transactionId: error.transactionId,
+         |                        ^^^^^
+    1071 |         receipt: error.receipt,
+    1072 |         gasUsed: error.gasUsed,
+    1073 |         gasLimit: error.gasLimit,
+
+ERROR in src/sdk/sdk.ts:1071:18
+TS2571: Object is of type 'unknown'.
+    1069 |         error: error.message,
+    1070 |         transactionId: error.transactionId,
+  > 1071 |         receipt: error.receipt,
+         |                  ^^^^^
+    1072 |         gasUsed: error.gasUsed,
+    1073 |         gasLimit: error.gasLimit,
+    1074 |         contractAddress: error.contractAddress,
+
+ERROR in src/sdk/sdk.ts:1072:18
+TS2571: Object is of type 'unknown'.
+    1070 |         transactionId: error.transactionId,
+    1071 |         receipt: error.receipt,
+  > 1072 |         gasUsed: error.gasUsed,
+         |                  ^^^^^
+    1073 |         gasLimit: error.gasLimit,
+    1074 |         contractAddress: error.contractAddress,
+    1075 |         functionName: error.functionName,
+
+ERROR in src/sdk/sdk.ts:1073:19
+TS2571: Object is of type 'unknown'.
+    1071 |         receipt: error.receipt,
+    1072 |         gasUsed: error.gasUsed,
+  > 1073 |         gasLimit: error.gasLimit,
+         |                   ^^^^^
+    1074 |         contractAddress: error.contractAddress,
+    1075 |         functionName: error.functionName,
+    1076 |         parameters: error.parameters
+
+ERROR in src/sdk/sdk.ts:1074:26
+TS2571: Object is of type 'unknown'.
+    1072 |         gasUsed: error.gasUsed,
+    1073 |         gasLimit: error.gasLimit,
+  > 1074 |         contractAddress: error.contractAddress,
+         |                          ^^^^^
+    1075 |         functionName: error.functionName,
+    1076 |         parameters: error.parameters
+    1077 |       });
+
+ERROR in src/sdk/sdk.ts:1075:23
+TS2571: Object is of type 'unknown'.
+    1073 |         gasLimit: error.gasLimit,
+    1074 |         contractAddress: error.contractAddress,
+  > 1075 |         functionName: error.functionName,
+         |                       ^^^^^
+    1076 |         parameters: error.parameters
+    1077 |       });
+    1078 |       
+
+ERROR in src/sdk/sdk.ts:1076:21
+TS2571: Object is of type 'unknown'.
+    1074 |         contractAddress: error.contractAddress,
+    1075 |         functionName: error.functionName,
+  > 1076 |         parameters: error.parameters
+         |                     ^^^^^
+    1077 |       });
+    1078 |       
+    1079 |       // Provide specific suggestions based on error
+
+ERROR in src/sdk/sdk.ts:1080:11
+TS2571: Object is of type 'unknown'.
+    1078 |       
+    1079 |       // Provide specific suggestions based on error
+  > 1080 |       if (error.message.includes('Insufficient')) {
+         |           ^^^^^
+    1081 |         throw new Error('Insufficient balance or allowance. Check token balances and approvals.');
+    1082 |       } else if (error.message.includes('Not associated')) {
+    1083 |         throw new Error('Token not associated. Please associate the token with your account.');
+
+ERROR in src/sdk/sdk.ts:1082:18
+TS2571: Object is of type 'unknown'.
+    1080 |       if (error.message.includes('Insufficient')) {
+    1081 |         throw new Error('Insufficient balance or allowance. Check token balances and approvals.');
+  > 1082 |       } else if (error.message.includes('Not associated')) {
+         |                  ^^^^^
+    1083 |         throw new Error('Token not associated. Please associate the token with your account.');
+    1084 |       } else if (error.message.includes('Invalid amount')) {
+    1085 |         throw new Error('Invalid token amount. Please check the amount and try again.');
+
+ERROR in src/sdk/sdk.ts:1084:18
+TS2571: Object is of type 'unknown'.
+    1082 |       } else if (error.message.includes('Not associated')) {
+    1083 |         throw new Error('Token not associated. Please associate the token with your account.');
+  > 1084 |       } else if (error.message.includes('Invalid amount')) {
+         |                  ^^^^^
+    1085 |         throw new Error('Invalid token amount. Please check the amount and try again.');
+    1086 |       } else if (error.message.includes('Gas limit')) {
+    1087 |         throw new Error('Gas limit exceeded. Please try with a smaller amount or contact support.');
+
+ERROR in src/sdk/sdk.ts:1086:18
+TS2571: Object is of type 'unknown'.
+    1084 |       } else if (error.message.includes('Invalid amount')) {
+    1085 |         throw new Error('Invalid token amount. Please check the amount and try again.');
+  > 1086 |       } else if (error.message.includes('Gas limit')) {
+         |                  ^^^^^
+    1087 |         throw new Error('Gas limit exceeded. Please try with a smaller amount or contact support.');
+    1088 |       } else {
+    1089 |         throw new Error('Contract execution failed. Please check token balances, approvals, and associations.');
+
+error Command failed with signal "SIGTERM".
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.

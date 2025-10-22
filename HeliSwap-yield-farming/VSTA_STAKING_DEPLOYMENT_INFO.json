@@ -1,0 +1,77 @@
+{
+  "campaignInfo": {
+    "name": "VSTA Staking Campaign",
+    "description": "Stake VSTA/WHBAR LP tokens to earn VSTA rewards",
+    "deploymentStatus": "pending",
+    "createdAt": "2025-10-21T18:40:00.000Z"
+  },
+  "contracts": {
+    "factory": "0x00000000000000000000000000000000006c516a",
+    "whbar": "0x00000000000000000000000000000000004340cb",
+    "vstaToken": {
+      "address": "0x00000000000000000000000000000000006c5177",
+      "tokenId": "0.0.7098743",
+      "name": "Vista Token",
+      "symbol": "VSTA",
+      "decimals": 3,
+      "maxSupply": 100000
+    },
+    "deployer": {
+      "accountId": "0.0.6175751",
+      "address": "0x00000000000000000000000000000000005e3c07"
+    }
+  },
+  "campaignSettings": {
+    "stakingToken": "LP_TOKEN_ADDRESS_TBD",
+    "rewardToken": "0x00000000000000000000000000000000006c5177",
+    "rewardTokenId": "0.0.7098743",
+    "rewardAmount": "10000",
+    "rewardAmountWei": "10000000",
+    "duration": "604800",
+    "durationHuman": "7 days"
+  },
+  "deploymentSteps": {
+    "completed": [],
+    "pending": [
+      "1. Create VSTA/WHBAR liquidity pool via frontend",
+      "2. Get LP token address from pool creation",
+      "3. Deploy MultiRewards campaign via Factory",
+      "4. Associate VSTA token with campaign contract",
+      "5. Approve VSTA tokens for campaign",
+      "6. Enable VSTA rewards in campaign",
+      "7. Send initial VSTA rewards to campaign"
+    ]
+  },
+  "manualCommands": {
+    "step3_deployCampaign": "npx hardhat deployCampaign --factory 0x00000000000000000000000000000000006c516a --owner 0x00000000000000000000000000000000005e3c07 --token LP_TOKEN_ADDRESS --network testnet",
+    "step4_associateVSTA": "npx hardhat associateToken --accountid CAMPAIGN_ADDRESS --pk DEPLOYER_PRIVATE_KEY --tokenid 0.0.7098743 --network testnet",
+    "step6_enableRewards": "npx hardhat enableReward --campaign CAMPAIGN_ADDRESS --reward 0x00000000000000000000000000000000006c5177 --duration 604800 --hts true --network testnet",
+    "step7_sendRewards": "npx hardhat sendReward --campaign CAMPAIGN_ADDRESS --reward 0x00000000000000000000000000000000006c5177 --amount 10000000 --network testnet"
+  },
+  "frontendIntegration": {
+    "vstaToken": {
+      "address": "0x00000000000000000000000000000000006c5177",
+      "tokenId": "0.0.7098743",
+      "symbol": "VSTA",
+      "name": "Vista Token"
+    },
+    "whbarToken": {
+      "address": "0x00000000000000000000000000000000004340cb",
+      "symbol": "WHBAR",
+      "name": "Wrapped HBAR"
+    },
+    "createPoolUrl": "http://localhost:3000/create/VSTA/WHBAR",
+    "farmsUrl": "http://localhost:3000/farms"
+  },
+  "userInstructions": {
+    "associateToken": "npx hardhat associateToken --accountid USER_ACCOUNT_ID --pk USER_PRIVATE_KEY --tokenid 0.0.7098743 --network testnet",
+    "getLPTokens": "Add liquidity at http://localhost:3000/create/VSTA/WHBAR",
+    "stakeInstructions": [
+      "1. Associate VSTA token with user account",
+      "2. Get VSTA/WHBAR LP tokens by adding liquidity", 
+      "3. Approve LP tokens for staking contract",
+      "4. Stake LP tokens to earn VSTA rewards",
+      "5. Claim VSTA rewards periodically"
+    ]
+  }
+}

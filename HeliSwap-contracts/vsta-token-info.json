@@ -1,0 +1,10 @@
+{
+  "name": "Vista Token",
+  "symbol": "VSTA",
+  "maxSupply": 100000,
+  "decimals": 3,
+  "tokenAddress": "0x00000000000000000000000000000000006c5177",
+  "tokenId": "0.0.7098743",
+  "network": "testnet",
+  "deployedAt": "2025-10-21T03:29:47.623Z"
+}

@@ -1,0 +1,12 @@
+{
+  "evmAddress": "0x00000000000000000000000000000000006c516c",
+  "accountId": "0.0.7098748",
+  "network": "testnet",
+  "description": "HeliSwap Router Contract",
+  "approvalInfo": {
+    "vstaTokenId": "0.0.7098743",
+    "userAccount": "0.0.6175751",
+    "approvalAmount": "100000",
+    "note": "Use Account ID (0.0.7098748) NOT EVM address for approvals"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "redeployment": {
+    "timestamp": "2025-10-22T03:10:19.221Z",
+    "reason": "Fix Router-VSTA token association issues",
+    "status": "completed"
+  },
+  "contracts": {
+    "factory": "0x00000000000000000000000000000000006c6590",
+    "router": "0x00000000000000000000000000000000006c6592",
+    "whbar": "0x00000000000000000000000000000000004340cb",
+    "feeToSetter": "0x00000000000000000000000000000000005e3c07"
+  },
+  "tokens": {
+    "vsta": {
+      "id": "0.0.7098743",
+      "address": "0x00000000000000000000000000000000006c5177",
+      "symbol": "VSTA",
+      "name": "Vista Token",
+      "decimals": 3
+    }
+  },
+  "associations": {
+    "routerVSTA": "pending",
+    "userVSTA": "completed"
+  },
+  "nextSteps": [
+    "Associate VSTA token with new Router contract",
+    "Restart frontend",
+    "Test adding VSTA/WHBAR liquidity",
+    "Verify all operations work correctly"
+  ]
+}
